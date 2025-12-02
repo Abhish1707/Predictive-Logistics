@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+alembic
+psycopg2-binary
+pandas
+scikit-learn
+xgboost
+python-dotenv
+pydantic-settings
+redis
